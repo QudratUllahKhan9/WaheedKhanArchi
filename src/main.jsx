@@ -6,5 +6,7 @@ import './styles/header.css'
 import './styles/hero.css'
 import './styles/projects.css'
 import './styles/sections.css'
+import './styles/pages.css'
+import './styles/overlay.css'
 
 createRoot(document.getElementById('root')).render(<App />)
