@@ -89,7 +89,7 @@
   padding: 2px 0;
   transition: width 0.35s var(--ease), opacity 0.3s;
 }
-.ov-search:focus-within input, .ov-search input:not(:placeholder-shown) { width: 180px; opacity: 1; }
+.ov-search:focus-within input.ov-search input:not(:placeholder-shown) { width: 180px; opacity: 1; }
 .ov-search button { display: inline-flex; color: #333; }
 .ov-search input:focus { outline: none; }
 

@@ -1,56 +1,43 @@
+// Khan Studio — real team data (24 members)
+// Photos: img/team/*.jpg (real portraits). Members without a photo render initials.
 export const team = [
-  {
-    id: 'zain',
-    name: 'Zain',
-    role: 'Founding Partner — Architecture',
-    since: '2016',
-    bio: 'Leads the studio\u2019s architectural work from first sketch to handover. Ten years of practice across houses, workplaces and towers in Islamabad and Dubai.',
-    image: 'img/m1.jpg',
-    focus: 'Concept · Delivery'
-  },
-  {
-    id: 'zayan',
-    name: 'Zayan',
-    role: 'Founding Partner — Design Director',
-    since: '2016',
-    bio: 'Sets the material and spatial language of every project, and keeps the drawings honest. Believes a building should be quiet before it is clever.',
-    image: 'img/m2.jpg',
-    focus: 'Design · Materials'
-  },
-  {
-    id: 'ayesha',
-    name: 'Ayesha Khan',
-    role: 'Senior Architect — Gulf desk',
-    since: '2019',
-    bio: 'Runs the Dubai projects — towers, workplaces and masterplanning. Detail-obsessed about facades, shading and daylight.',
-    image: 'img/m3.jpg',
-    focus: 'Towers · Facade'
-  },
-  {
-    id: 'hassan',
-    name: 'Hassan Raza',
-    role: 'Interior Lead',
-    since: '2018',
-    bio: 'Interior architecture, joinery and furniture, all drawn in-house. One material family from the entry to the last handle.',
-    image: 'img/m4.jpg',
-    focus: 'Interiors · Joinery'
-  },
-  {
-    id: 'mariam',
-    name: 'Mariam Siddiqui',
-    role: 'Head of Digital',
-    since: '2020',
-    bio: 'Keeps one model at construction tolerance across drawings, quantities and client walkthroughs — and builds the studio\u2019s real-time tools.',
-    image: 'img/m5.jpg',
-    focus: 'BIM · Visualisation'
-  },
-  {
-    id: 'usman',
-    name: 'Usman Tariq',
-    role: 'Project Architect',
-    since: '2021',
-    bio: 'On site most mornings. Coordinates consultants and contractors so the detail that was drawn is the detail that gets built.',
-    image: 'img/m6.jpg',
-    focus: 'Site · Coordination'
-  }
+  // Board & Executive Management
+  { id: 'waheed', name: 'Mr. Waheed', role: 'CEO & Founder | Principal Architect', since: '2021', dept: 'Leadership', image: 'img/team/waheed.jpg', focus: 'Leadership · Architecture' },
+  { id: 'ismail', name: 'Mr. Ismail Khan', role: 'Director | Business Development', since: '2021', dept: 'Leadership', image: 'img/team/ismail.jpg', focus: 'Leadership · Business' },
+
+  // Architecture & Design
+  { id: 'hanif', name: 'Hanif Khan', role: 'Associate Architect | Architecture Lead', since: '2021', dept: 'Architecture & Design', image: 'img/team/hanif.jpg', focus: 'Architecture' },
+  { id: 'mustafa', name: 'Mustafa', role: 'Senior Architect', since: '2022', dept: 'Architecture & Design', image: 'img/team/mustafa.jpg', focus: 'Architecture' },
+  { id: 'tayyab', name: 'Tayyab Khan', role: 'BIM Architect', since: '2025', dept: 'Architecture & Design', image: 'img/team/tayyab.jpg', focus: 'Architecture · BIM' },
+  { id: 'aiman', name: 'Aiman Nazir', role: 'Interior Designer', since: '2025', dept: 'Architecture & Design', image: 'img/team/aiman.jpg', focus: 'Interior design' },
+
+  // BIM & Digital Engineering
+  { id: 'asad', name: 'Asad Ullah Khan', role: 'BIM Lead / Coordinator | BIM Modeler', since: '2021', dept: 'BIM & Digital Engineering', image: 'img/team/asad.jpg', focus: 'BIM coordination' },
+  { id: 'ahmed-raza', name: 'Engr. Ahmed Raza', role: 'Senior MEP BIM Modeler', since: '2021', dept: 'BIM & Digital Engineering', image: 'img/team/ahmed-raza.jpg', focus: 'MEP BIM' },
+  { id: 'usman-ali', name: 'Engr. Usman Ali', role: 'Mechanical BIM Modeler', since: '2022', dept: 'BIM & Digital Engineering', image: 'img/team/usman.jpg', focus: 'Mechanical BIM' },
+  { id: 'senan', name: 'Senan Khan', role: 'Electrical BIM Modeler', since: '2023', dept: 'BIM & Digital Engineering', image: 'img/team/senan.jpg', focus: 'Electrical BIM' },
+  { id: 'salman', name: 'Engr. Salman Khan', role: 'Plumbing & Fire Protection BIM Modeler', since: '2024', dept: 'BIM & Digital Engineering', image: '', focus: 'Plumbing & fire BIM' },
+  { id: 'hamza', name: 'Hamza Malik', role: 'Architectural BIM Modeler', since: '2024', dept: 'BIM & Digital Engineering', image: '', focus: 'Architectural BIM' },
+  { id: 'fahad', name: 'Fahad Ahmed', role: 'Structural BIM Modeler', since: '2025', dept: 'BIM & Digital Engineering', image: '', focus: 'Structural BIM' },
+  { id: 'zubair', name: 'Zubair Hassan', role: 'MEP BIM Coordinator', since: '2025', dept: 'BIM & Digital Engineering', image: '', focus: 'MEP coordination' },
+  { id: 'danish', name: 'Danish Iqbal', role: 'BIM Modeler | Digital Engineering', since: '2026', dept: 'BIM & Digital Engineering', image: '', focus: 'Digital engineering' },
+
+  // Civil & Structural Engineering
+  { id: 'zia', name: 'Engr. Zia Ullah Khan', role: 'Civil Engineer | B.Sc. Civil Engineering', since: '', dept: 'Civil & Structural Engineering', image: 'img/team/zia.jpg', focus: 'Civil engineering' },
+
+  // IT & Technology
+  { id: 'qudrat', name: 'Qudrat Ullah Khan', role: 'Head of IT Department | Software Engineer', since: '', dept: 'IT & Technology', image: 'img/team/qudrat.jpg', focus: 'IT leadership' },
+  { id: 'afnan', name: 'Muhammad Afnan', role: 'IT & Technical Support', since: '', dept: 'IT & Technology', image: '', focus: 'IT support' },
+
+  // Sales & Business Development
+  { id: 'raja-saad', name: 'Raja Saad', role: 'Head of Business Development', since: '', dept: 'Business Development', image: '', focus: 'Business development' },
+  { id: 'ahmad', name: 'Ahmad Mushtaq', role: 'Sales Executive', since: '', dept: 'Business Development', image: '', focus: 'Sales' },
+
+  // Finance & Accounts
+  { id: 'arsalan', name: 'Arsalan Khan', role: 'Accountant | Finance & Accounts', since: '', dept: 'Finance & Accounts', image: '', focus: 'Finance' },
+
+  // HR & Administration
+  { id: 'ayesha-noor', name: 'Ayesha Noor', role: 'Human Resources Officer', since: '', dept: 'HR & Administration', image: 'img/team/ayesha.jpg', focus: 'Human resources' },
+  { id: 'sana', name: 'Sana Malik', role: 'Administration Officer', since: '', dept: 'HR & Administration', image: 'img/team/sana.jpg', focus: 'Administration' },
+  { id: 'hira', name: 'Hira Ahmed', role: 'Administrative Assistant', since: '', dept: 'HR & Administration', image: '', focus: 'Administration' },
 ]

@@ -14,7 +14,7 @@ export default function Home({ navigate }) {
 
       <section className="section wrap home-intro">
         <Reveal className="home-intro-head">
-          <p className="eyebrow">Studio — Islamabad &amp; Dubai</p>
+          <p className="eyebrow">Studio, E-11 Islamabad</p>
           <h2 className="statement">
             We design buildings, interiors and digital tools that are
             <span className="ital"> quiet, exact and made to last.</span>
@@ -22,14 +22,13 @@ export default function Home({ navigate }) {
         </Reveal>
         <Reveal className="home-intro-cols" delay={90}>
           <p>
-            Zain &amp; Zayan is a multidisciplinary studio of sixteen people. We take
-            a small number of projects each year so the people who draw a building
-            are the people who detail it and see it built.
+            Khan Studio is an architecture, interior and digital practice founded in
+            2021. We keep the team small so the people who draw a building are the
+            people who detail it and see it built.
           </p>
           <p>
-            Our work spans private houses in the Margalla foothills, workplaces on
-            Jinnah Avenue and towers in Business Bay — one material language,
-            resolved the same way in both cities.
+            The work runs from private houses in the Margalla foothills to workplaces
+            in Islamabad and towers in Dubai, drawn in one material language.
           </p>
           <a className="btn btn--line" href="#/about">
             About the studio <span className="arw">↗</span>
@@ -40,15 +39,15 @@ export default function Home({ navigate }) {
       <ParallaxBand
         image="img/dubai-1.jpg"
         image2="img/dubai-3.jpg"
-        label="Dubai — Business Bay"
+        label="Dubai, Business Bay"
         title="Height, held in proportion."
-        note="Towers are not an exercise in scale. They are a facade, a shadow and a street edge — drawn at the same tolerance as a house."
+        note="A tower is a facade, a shadow and a street edge. It is drawn at the same tolerance as a house."
       />
 
       <section className="section wrap home-work">
         <div className="section-head">
           <div>
-            <p className="eyebrow">01 — Selected work</p>
+            <p className="eyebrow">01 Selected work</p>
             <h2 className="section-title">
               Recent <span className="ital">projects.</span>
             </h2>
@@ -78,10 +77,10 @@ export default function Home({ navigate }) {
           </Reveal>
           <div className="stat-row">
             {[
-              ['10', 'Years of practice'],
+              ['2021', 'Studio founded'],
               ['48', 'Projects delivered'],
-              ['2', 'Cities — ISB & DXB'],
-              ['16', 'People in the studio']
+              ['2', 'Cities, ISB and DXB'],
+              ['12', 'People in the studio']
             ].map(([n, l], i) => (
               <Reveal className="stat-cell" key={l} delay={i * 70}>
                 <span className="stat-num tabular">{n}</span>
@@ -91,7 +90,7 @@ export default function Home({ navigate }) {
           </div>
           <Reveal className="home-stats-foot" delay={120}>
             <p>
-              A small studio, deliberately. Every project is drawn, detailed and
+              A small studio, on purpose. Every project is drawn, detailed and
               supervised by the same team.
             </p>
             <button className="btn btn--light" onClick={() => navigate('/contact')}>
@@ -104,9 +103,9 @@ export default function Home({ navigate }) {
       <section className="section wrap home-team-teaser">
         <div className="section-head">
           <div>
-            <p className="eyebrow">02 — The people</p>
+            <p className="eyebrow">02 The people</p>
             <h2 className="section-title">
-              Sixteen people, <span className="ital">seven</span> you should know.
+              Twelve people, <span className="ital">six</span> you should know.
             </h2>
           </div>
           <a className="btn btn--line" href="#/team">

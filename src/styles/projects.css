@@ -161,7 +161,7 @@
   font-weight: 400;
   line-height: 1.15;
 }
-.row-cat, .row-year {
+.row-cat.row-year {
   font-size: 10.5px;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -305,7 +305,7 @@
 @media (max-width: 1000px) {
   .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .row-hit { grid-template-columns: 34px minmax(0, 1fr) 64px; row-gap: 4px; }
-  .row-cat, .row-loc, .row-thumb { display: none; }
+  .row-cat.row-loc.row-thumb { display: none; }
   .detail-grid { grid-template-columns: 1fr; }
 }
 @media (max-width: 620px) {

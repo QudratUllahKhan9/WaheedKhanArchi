@@ -1,7 +1,7 @@
 import { useReveal } from '../hooks/useScroll.js'
 
 /**
- * Full-screen split menu — modelled on the supplied reference screenshot:
+ * Full-screen split menu, modelled on the supplied reference screenshot:
  * grayscale photo panel on the left half, white panel on the right with
  * large nav items, utility row (globe / EN / search / close) and social row.
  *
@@ -33,7 +33,7 @@ export default function MenuOverlay({ open, onClose, onNavigate, query, setQuery
         <img src="img/m3.jpg" alt="The studio at work" />
         <div className="ov-left-veil" />
         <div className="ov-left-caption">
-          <span className="eyebrow eyebrow--light">Zain &amp; Zayan Studio</span>
+          <span className="eyebrow eyebrow--light">Khan Studio</span>
           <p>Islamabad <span className="slash">/</span> Dubai</p>
         </div>
       </div>
@@ -98,9 +98,9 @@ export default function MenuOverlay({ open, onClose, onNavigate, query, setQuery
             ))}
           </div>
           <p className="ov-addr">
-            F-7 Markaz, Islamabad
+            E-11, Islamabad
             <br />
-            studio@zainzayan.com
+            studio@khanstudio.pk
           </p>
         </div>
       </div>

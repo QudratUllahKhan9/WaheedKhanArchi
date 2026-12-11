@@ -3,7 +3,7 @@ import { useSectionProgress } from '../hooks/useScroll.js'
 
 /**
  * Scroll-driven parallax band: two image layers drift at different speeds
- * and the caption pins — reads as motion, not as a static photo.
+ * and the caption pins, reads as motion, not as a static photo.
  */
 export default function ParallaxBand({ image, image2, label, title, note }) {
   const ref = useRef(null)

@@ -8,8 +8,7 @@ export default function Reveal({
   as: Tag = 'div',
   delay = 0,
   className = '',
-  children,
-  ...rest
+  children, ...rest
 }) {
   const [ref, shown] = useReveal()
   return (

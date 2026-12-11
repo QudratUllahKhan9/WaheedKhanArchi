@@ -4,20 +4,21 @@ import { useScrolled } from '../hooks/useScroll.js'
 const links = [
   ['/about', 'Studio'],
   ['/projects', 'Work'],
+  ['/services', 'Services'],
   ['/team', 'Team'],
   ['/contact', 'Contact']
 ]
 
 export default function Header({ onOpenMenu, navigate, route }) {
   const scrolled = useScrolled(40)
-  const dark = route !== '/' || scrolled
+  const light = route !== '/' || scrolled
 
   return (
-    <header className={`site-header ${dark ? 'solid' : 'on-hero'}`}>
+    <header className={`site-header ${light ? 'solid' : 'on-hero'}`}>
       <div className="wrap header-inner">
-        <button className="brand" onClick={() => navigate('/')} aria-label="Zain & Zayan — home">
-          <img className="brand-mark" src="logo.png" alt="Zain & Zayan" width="150" height="48" />
-          <img className="brand-mark brand-mark--light" src="logo-light.png" alt="" aria-hidden="true" width="150" height="48" />
+        <button className="brand" onClick={() => navigate('/')} aria-label="Khan Studio, home">
+          <img className="brand-mark" src="logo-khan.png" alt="Khan Studio" width="150" height="37" />
+          <img className="brand-mark brand-mark--light" src="logo-khan-white.png" alt="" aria-hidden="true" width="150" height="37" />
         </button>
 
         <nav className="nav" aria-label="Primary">
@@ -34,13 +35,13 @@ export default function Header({ onOpenMenu, navigate, route }) {
 
         <div className="header-right">
           <button className="nav-meta" onClick={() => navigate('/contact')}>
-            Islamabad <span className="dot">·</span> Dubai
+            E-11 <span className="dot">/</span> Islamabad
           </button>
           <button className="btn btn--line header-cta" onClick={() => navigate('/contact')}>
-            Start a project <span className="arw">↗</span>
+            Start a project <span className="arw">+</span>
           </button>
 
-          <button className="menu-btn" onClick={onOpenMenu} aria-label="Open menu" aria-expanded="true">
+          <button className="menu-btn" onClick={onOpenMenu} aria-label="Open menu" aria-expanded="false">
             <span />
             <span />
             <span />

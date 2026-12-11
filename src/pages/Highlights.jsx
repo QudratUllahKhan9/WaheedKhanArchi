@@ -2,12 +2,12 @@ import Reveal from '../components/Reveal.jsx'
 import PageHeader from '../components/PageHeader.jsx'
 
 const items = [
-  ['2026', 'Business Bay tower — concept approved by client', 'Dubai', 'img/dubai-1.jpg'],
+  ['2026', 'Business Bay tower, concept approved by client', 'Dubai', 'img/dubai-1.jpg'],
   ['2025', 'Margalla House completed and handed over', 'Islamabad', 'img/n-margalla.jpg'],
-  ['2025', 'Shortlisted — emerging studio, South Asia design review', 'Karachi', 'img/n-bluearea.jpg'],
+  ['2025', 'Shortlisted, emerging studio, South Asia design review', 'Karachi', 'img/n-bluearea.jpg'],
   ['2024', 'Saidpur Courtyard guesthouse opens', 'Islamabad', 'img/n-saidpur.jpg'],
   ['2024', 'Studio opens a Gulf desk in Business Bay', 'Dubai', 'img/dubai-3.jpg'],
-  ['2023', 'Hunza Retreat — first suites completed', 'Hunza', 'img/n-hunza.jpg'],
+  ['2023', 'Hunza Retreat, first suites completed', 'Hunza', 'img/n-hunza.jpg'],
   ['2022', 'Rawal Lake House completed', 'Islamabad', 'img/n-margalla.jpg']
 ]
 

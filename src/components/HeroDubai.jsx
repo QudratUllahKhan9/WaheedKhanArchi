@@ -137,7 +137,7 @@ export default function HeroDubai({ compact = false }) {
           <div className="hero-bottom">
             <p className="hero-lede">
               An architecture, interior and digital studio working between
-              Islamabad and Dubai — buildings that hold their calm for decades.
+              Islamabad and Dubai, buildings that hold their calm for decades.
             </p>
 
             <div className="hero-actions">

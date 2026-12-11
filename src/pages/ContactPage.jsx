@@ -19,20 +19,20 @@ export default function Contact() {
                 <dt>Islamabad studio</dt>
                 <dd>
                   Office 4, Second Floor<br />
-                  F-7 Markaz, Islamabad 44000<br />
+                  E-11, Islamabad 44000<br />
                   Pakistan
                 </dd>
               </div>
               <div>
-                <dt>Dubai desk</dt>
+                <dt>Work</dt>
                 <dd>
-                  Business Bay<br />
-                  Dubai, United Arab Emirates
+                  Projects across Pakistan<br />
+                  and the United Arab Emirates
                 </dd>
               </div>
               <div>
                 <dt>Email</dt>
-                <dd><a href="mailto:studio@zainzayan.com">studio@zainzayan.com</a></dd>
+                <dd><a href="mailto:studio@khanstudio.pk">studio@khanstudio.pk</a></dd>
               </div>
               <div>
                 <dt>Telephone</dt>
@@ -40,11 +40,11 @@ export default function Contact() {
               </div>
               <div>
                 <dt>Hours</dt>
-                <dd>Mon — Fri, 10:00 — 18:00 PKT</dd>
+                <dd>Mon, Fri, 10:00 to 18:00 PKT</dd>
               </div>
               <div>
                 <dt>New work</dt>
-                <dd>We take 6–8 new projects a year.</dd>
+                <dd>We take six to eight projects a year.</dd>
               </div>
             </dl>
           </Reveal>

@@ -20,7 +20,7 @@ export default function ContactForm({ compact = false }) {
         <p className="eyebrow">Enquiry prepared</p>
         <h3>Thank you, {form.name || 'friend'}.</h3>
         <p>
-          This is a front-end concept form — nothing has been sent yet. Connect it to
+          This is a front-end concept form, nothing has been sent yet. Connect it to
           the studio inbox or a CRM and enquiries land there directly.
         </p>
         <button className="btn btn--line" onClick={() => setSent(false)}>
@@ -49,7 +49,7 @@ export default function ContactForm({ compact = false }) {
       <div className="field full">
         <label htmlFor="message">Tell us about it</label>
         <textarea id="message" name="message" rows="4" value={form.message} onChange={change}
-          placeholder="Site, scale, timeline — as much or as little as you like." />
+          placeholder="Site, scale, timeline, as much or as little as you like." />
       </div>
       <div className="form-foot">
         <p className="form-note">We reply to every enquiry within two working days.</p>

@@ -13,21 +13,22 @@ import Career from './pages/Career.jsx'
 import ContactPage from './pages/ContactPage.jsx'
 import { projects } from './data/projects.js'
 
-/* ── tiny hash router ─────────────────────────────────────────── */
+/* minimal hash router */
 const readRoute = () => {
   const h = window.location.hash.replace(/^#/, '')
   return h.startsWith('/') ? h : '/'
 }
 
+const BRAND = 'Khan Studio'
 const TITLES = {
-  '/': 'Zain & Zayan — Architecture, Interior & Digital',
-  '/about': 'About — Zain & Zayan',
-  '/projects': 'Projects — Zain & Zayan',
-  '/services': 'Services — Zain & Zayan',
-  '/highlights': 'Highlights — Zain & Zayan',
-  '/team': 'Team — Zain & Zayan',
-  '/career': 'Career — Zain & Zayan',
-  '/contact': 'Contact — Zain & Zayan'
+  '/': BRAND + '. Architecture, interior and digital, Islamabad',
+  '/about': 'Studio. ' + BRAND,
+  '/projects': 'Projects. ' + BRAND,
+  '/services': 'Services. ' + BRAND,
+  '/highlights': 'Highlights. ' + BRAND,
+  '/team': 'Team. ' + BRAND,
+  '/career': 'Career. ' + BRAND,
+  '/contact': 'Contact. ' + BRAND
 }
 
 export default function App() {
@@ -45,9 +46,7 @@ export default function App() {
     return () => window.removeEventListener('hashchange', onHash)
   }, [])
 
-  useEffect(() => {
-    document.title = TITLES[route] || TITLES['/']
-  }, [route])
+  useEffect(() => { document.title = TITLES[route] || TITLES['/'] }, [route])
 
   useEffect(() => {
     document.body.style.overflow = menu || active ? 'hidden' : ''
@@ -63,18 +62,13 @@ export default function App() {
   }
 
   const openProject = (p) => setActive(p)
-
   const nextProject = () => {
     if (!active) return
     const i = projects.findIndex((p) => p.id === active.id)
     setActive(projects[(i + 1) % projects.length])
   }
-
   const withNext = active
-    ? {
-        ...active,
-        nextName: projects[(projects.findIndex((p) => p.id === active.id) + 1) % projects.length].name
-      }
+    ? { ...active, nextName: projects[(projects.findIndex((p) => p.id === active.id) + 1) % projects.length].name }
     : null
 
   let page = <Home navigate={navigate} />
@@ -89,13 +83,8 @@ export default function App() {
   return (
     <>
       <Header onOpenMenu={() => setMenu(true)} navigate={navigate} route={route} />
-
-      <main key={route} className="page">
-        {page}
-      </main>
-
+      <main key={route} className="page">{page}</main>
       <Footer navigate={navigate} />
-
       <MenuOverlay
         open={menu}
         onClose={() => setMenu(false)}
@@ -103,10 +92,7 @@ export default function App() {
         query={query}
         setQuery={setQuery}
       />
-
-      {withNext && (
-        <ProjectDetail project={withNext} onClose={() => setActive(null)} onNext={nextProject} />
-      )}
+      {withNext && <ProjectDetail project={withNext} onClose={() => setActive(null)} onNext={nextProject} />}
     </>
   )
 }

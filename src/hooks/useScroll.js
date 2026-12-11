@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 
-/* Reveal on scroll — adds .in when the element enters the viewport. */
+/* Reveal on scroll, adds .in when the element enters the viewport. */
 export function useReveal(options = {}) {
   const ref = useRef(null)
   const [shown, setShown] = useState(false)

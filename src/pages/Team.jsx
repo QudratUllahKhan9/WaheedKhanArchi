@@ -2,13 +2,25 @@ import Reveal from '../components/Reveal.jsx'
 import PageHeader from '../components/PageHeader.jsx'
 import { team } from '../data/team.js'
 
+function initials(name) {
+  return name
+    .replace('Engr. ', '')
+    .replace('Mr. ', '')
+    .replace('Ms. ', '')
+    .split(' ')
+    .slice(0, 2)
+    .map((w) => w[0])
+    .join('')
+    .toUpperCase()
+}
+
 export default function Team({ navigate }) {
   return (
     <>
       <PageHeader
         kicker="The team"
         title={<>Small studio, <span className="ital">senior</span> hands.</>}
-        note="Seven of the sixteen people you will actually work with. Architects, interior designers and digital specialists — one team across Islamabad and Dubai."
+        note="The full team of twenty-four you will actually work with. Architects, engineers, BIM specialists and support staff, one team across Islamabad and the Gulf."
       />
 
       <section className="section wrap team-section">
@@ -16,27 +28,49 @@ export default function Team({ navigate }) {
           {team.map((m, i) => (
             <Reveal as="article" className="member" key={m.id} delay={(i % 3) * 80}>
               <figure className="member-figure">
-                <img src={m.image} alt={`${m.name} — ${m.role}`} loading="lazy" />
+                {m.image ? (
+                  <img src={m.image} alt={`${m.name}, ${m.role}`} loading="lazy" />
+                ) : (
+                  <div
+                    className="member-placeholder"
+                    style={{
+                      width: '100%',
+                      height: '100%',
+                      display: 'flex',
+                      alignItems: 'center',
+                      justifyContent: 'center',
+                      background: '#e8e5df',
+                      color: '#a8a49b',
+                      fontSize: '42px',
+                      fontWeight: 700,
+                      letterSpacing: '3px',
+                    }}
+                  >
+                    <span>{initials(m.name)}</span>
+                  </div>
+                )}
                 <figcaption className="member-hover">
-                  <p>{m.bio}</p>
+                  <p>{m.bio || m.focus}</p>
                   <span className="member-focus">{m.focus}</span>
                 </figcaption>
               </figure>
               <div className="member-meta">
                 <h2>{m.name}</h2>
                 <p className="member-role">{m.role}</p>
-                <p className="member-since tabular">In the studio since {m.since}</p>
+                {m.since && (
+                  <p className="member-since tabular">In the studio since {m.since}</p>
+                )}
               </div>
             </Reveal>
           ))}
         </div>
 
         <Reveal className="team-note">
-          <p className="eyebrow">A note on this page</p>
+          <p className="eyebrow">Departments</p>
           <p>
-            Team photographs are illustrative placeholders from public-domain / Creative
-            Commons sources — swap them for real studio portraits before publishing.
-            Names, roles and biographies are sample copy for the layout.
+            Leadership · Architecture &amp; Design · BIM &amp; Digital Engineering · Civil &amp;
+            Structural Engineering · IT &amp; Technology · Business Development · Finance
+            &amp; Accounts · HR &amp; Administration
           </p>
         </Reveal>
       </section>

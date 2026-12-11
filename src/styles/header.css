@@ -56,8 +56,8 @@
   transform-origin: left;
   transition: transform 0.45s var(--ease);
 }
-.nav-link:hover, .nav-link.is-current { opacity: 1; }
-.nav-link:hover::after, .nav-link.is-current::after { transform: scaleX(1); }
+.nav-link:hover.nav-link.is-current { opacity: 1; }
+.nav-link:hover::after.nav-link.is-current::after { transform: scaleX(1); }
 
 .header-right { display: flex; align-items: center; gap: 20px; }
 .nav-meta {
@@ -72,7 +72,7 @@
 .site-header.on-hero .header-cta { border-color: rgba(255, 255, 255, 0.4); color: #fff; }
 .site-header.on-hero .header-cta:hover { background: #fff; color: var(--ink); border-color: #fff; }
 
-/* Menu trigger — three rules, like the reference utility row */
+/* Menu trigger, three rules, like the reference utility row */
 .menu-btn {
   width: 34px;
   height: 34px;
@@ -98,6 +98,6 @@
 }
 @media (max-width: 860px) {
   :root { --header-h: 72px; }
-  .nav, .header-cta { display: none; }
+  .nav.header-cta { display: none; }
   .brand { width: 120px; height: 36px; }
 }

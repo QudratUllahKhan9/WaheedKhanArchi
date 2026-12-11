@@ -25,7 +25,7 @@ export default function Projects({ onOpen }) {
   return (
     <>
       <PageHeader
-        kicker="Projects — 2022 / 2026"
+        kicker="Projects, 2022 / 2026"
         title={<>Selected <span className="ital">work.</span></>}
         note={`${projects.length} projects across Islamabad, Dubai and the north. Built, in progress and research.`}
       />
@@ -77,7 +77,7 @@ export default function Projects({ onOpen }) {
                   <div className="card-meta">
                     <h3 className="card-title">{p.name}</h3>
                     <p className="card-loc">{p.location} <span className="slash">/</span> {p.country}</p>
-                    <p className="card-tag">{p.category} — {p.year}</p>
+                    <p className="card-tag">{p.category}, {p.year}</p>
                   </div>
                 </button>
               </Reveal>

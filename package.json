@@ -1,9 +1,9 @@
 {
-  "name": "zain-zayan-studio",
+  "name": "khan-studio",
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "Zain & Zayan — Architecture, Interior & Digital. Islamabad studio website (React + Vite).",
+  "description": "Khan Studio. Architecture, interior and digital, Islamabad. React and Vite site.",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
