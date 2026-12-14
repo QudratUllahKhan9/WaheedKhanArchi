@@ -1,92 +1,33 @@
-import Reveal from '../components/Reveal.jsx'
-import PageHeader from '../components/PageHeader.jsx'
-import ParallaxBand from '../components/ParallaxBand.jsx'
+import Pic from '../components/Pic.jsx'
+import { bySlug } from '../data/projects.js'
 
-const principles = [
-  ['01', 'Start with the site', 'Sun, slope, breeze and street. The first two weeks go into reading the place, not drawing the building.'],
-  ['02', 'One material family', 'Concrete, local stone and a single timber, chosen on site in real light and carried through every room.'],
-  ['03', 'Draw it once', 'Every project is modelled at construction tolerance. Drawings, quantities and walkthroughs come from that one model.'],
-  ['04', 'Senior hands', 'The people in the first meeting are the people who sign the last snag list.']
+const habits = [
+  ['We look at the site first', 'Sun, slope, wind and the street decide a lot. We read them before we draw.'],
+  ['We keep materials few', 'A small set of honest materials, checked on site in real daylight, ages better than many.'],
+  ['We model once', 'Drawings, quantities and walkthroughs come from one model, so they agree with each other.'],
+  ['The same people stay on', 'Whoever sits in your first meeting is still there at handover.']
 ]
 
 export default function About() {
   return (
-    <>
-      <PageHeader
-        kicker="Studio"
-        title={<>Considered buildings, <span className="ital">drawn once.</span></>}
-        note="Khan Studio is an architecture, interior and digital practice in E-11, Islamabad, founded in 2021, with projects across Pakistan and the Gulf."
-      />
-
-      <section className="section wrap about-body">
-        <Reveal className="about-cols">
-          <div>
-            <p className="lead">
-              We take a small number of projects each year so the people who draw a
-              building are the people who detail it and see it built.
-            </p>
-            <p>
-              Work begins with the site, the light and the way a place is actually used.
-              Then it is resolved in a restrained palette that will still feel right in
-              twenty years.
-            </p>
-            <p>
-              Our digital team models every project at construction tolerance, so
-              drawings, quantities and client walkthroughs come from one source of truth
-              instead of three sets of drawings.
-            </p>
-          </div>
-          <div className="about-side">
-            <dl>
-              <div><dt>Founded</dt><dd>2021, Islamabad</dd></div>
-              <div><dt>Studio</dt><dd>E-11, Islamabad</dd></div>
-              <div><dt>Practice</dt><dd>Architecture, Interior, Digital</dd></div>
-              <div><dt>Team</dt><dd>24 people, 7 departments</dd></div>
-              <div><dt>Work</dt><dd>Pakistan and the Gulf</dd></div>
-            </dl>
-            <img src="logo-khan.png" alt="Khan Studio logo" className="about-mark" />
-            <p className="eyebrow">Studio mark</p>
-          </div>
-        </Reveal>
-      </section>
-
-      <section className="section band-soft">
-        <div className="wrap">
-          <Reveal>
-            <p className="eyebrow">How we work</p>
-            <h2 className="section-title">Four principles, <span className="ital">no</span> exceptions.</h2>
-          </Reveal>
-          <div className="principle-list">
-            {principles.map(([n, t, c], i) => (
-              <Reveal className="principle" key={n} delay={i * 70}>
-                <span className="principle-no tabular">{n}</span>
-                <h3>{t}</h3>
-                <p>{c}</p>
-              </Reveal>
-            ))}
-          </div>
+    <div className="wrap page-top">
+      <h1>A studio in <span style={{ whiteSpace: 'nowrap' }}>E-11</span>, Islamabad</h1>
+      <div className="project-intro">
+        <div>
+          <p className="lead">Khan Studio started in 2021. We are architects, interior designers, engineers and BIM modellers working under one roof.</p>
+          <p>Some of our clients are building a house a few streets away. Others send us CAD files from the Gulf and need a coordinated model back. We treat both with the same care.</p>
         </div>
+        <dl>
+          <div><dt>Started</dt><dd>2021</dd></div>
+          <div><dt>Based in</dt><dd>E-11, Islamabad</dd></div>
+          <div><dt>Work in</dt><dd>Pakistan, the Gulf, Europe and the USA</dd></div>
+        </dl>
+      </div>
+      <figure className="wide"><Pic img={bySlug('paf-officers-club').cover} alt="PAF Officers Club facade proposal" /></figure>
+      <section className="section">
+        <div className="head"><h2>How we like to work</h2></div>
+        <ol className="steps">{habits.map(([t, c]) => <li key={t}><h3>{t}</h3><p>{c}</p></li>)}</ol>
       </section>
-
-      <ParallaxBand
-        image="img/dubai-5.jpg"
-        image2="img/dubai-2.jpg"
-        label="Dubai"
-        title="Two cities, one standard."
-        note="Gulf work is drawn by the same team, to the same detail, with the same site supervision. Only the climate changes."
-      />
-
-      <section className="section wrap">
-        <Reveal className="about-cta">
-          <h2 className="section-title">
-            Planning something <span className="ital">considered?</span>
-          </h2>
-          <div className="about-cta-actions">
-            <a className="btn btn--solid" href="#/contact">Start a project <span className="arw">↗</span></a>
-            <a className="btn btn--line" href="#/team">Meet the team <span className="arw">↗</span></a>
-          </div>
-        </Reveal>
-      </section>
-    </>
+    </div>
   )
 }

@@ -1,0 +1,918 @@
+{
+ "amaala-triple-bay": [
+  {
+   "src": "work/amaala-triple-bay/01.webp",
+   "small": "work/amaala-triple-bay/01-s.webp",
+   "w": 1851,
+   "h": 1047,
+   "sw": 1000
+  },
+  {
+   "src": "work/amaala-triple-bay/02.webp",
+   "small": "work/amaala-triple-bay/02-s.webp",
+   "w": 1924,
+   "h": 1228,
+   "sw": 1000
+  },
+  {
+   "src": "work/amaala-triple-bay/03.webp",
+   "small": "work/amaala-triple-bay/03-s.webp",
+   "w": 2040,
+   "h": 1053,
+   "sw": 1000
+  },
+  {
+   "src": "work/amaala-triple-bay/04.webp",
+   "small": "work/amaala-triple-bay/04-s.webp",
+   "w": 1108,
+   "h": 754,
+   "sw": 1000
+  },
+  {
+   "src": "work/amaala-triple-bay/05.webp",
+   "small": "work/amaala-triple-bay/05-s.webp",
+   "w": 1920,
+   "h": 1222,
+   "sw": 1000
+  },
+  {
+   "src": "work/amaala-triple-bay/06.webp",
+   "small": "work/amaala-triple-bay/06-s.webp",
+   "w": 1240,
+   "h": 1231,
+   "sw": 1000
+  },
+  {
+   "src": "work/amaala-triple-bay/07.webp",
+   "small": "work/amaala-triple-bay/07-s.webp",
+   "w": 1920,
+   "h": 1824,
+   "sw": 1000
+  },
+  {
+   "src": "work/amaala-triple-bay/08.webp",
+   "small": "work/amaala-triple-bay/08-s.webp",
+   "w": 1033,
+   "h": 763,
+   "sw": 1000
+  },
+  {
+   "src": "work/amaala-triple-bay/09.webp",
+   "small": "work/amaala-triple-bay/09-s.webp",
+   "w": 1863,
+   "h": 1212,
+   "sw": 1000
+  }
+ ],
+ "beverly-hills-lobby": [
+  {
+   "src": "work/beverly-hills-lobby/01.webp",
+   "small": "work/beverly-hills-lobby/01-s.webp",
+   "w": 1672,
+   "h": 941,
+   "sw": 1000
+  },
+  {
+   "src": "work/beverly-hills-lobby/02.webp",
+   "small": "work/beverly-hills-lobby/02-s.webp",
+   "w": 1672,
+   "h": 941,
+   "sw": 1000
+  },
+  {
+   "src": "work/beverly-hills-lobby/03.webp",
+   "small": "work/beverly-hills-lobby/03-s.webp",
+   "w": 1920,
+   "h": 819,
+   "sw": 1000
+  },
+  {
+   "src": "work/beverly-hills-lobby/04.webp",
+   "small": "work/beverly-hills-lobby/04-s.webp",
+   "w": 1672,
+   "h": 941,
+   "sw": 1000
+  },
+  {
+   "src": "work/beverly-hills-lobby/05.webp",
+   "small": "work/beverly-hills-lobby/05-s.webp",
+   "w": 1671,
+   "h": 941,
+   "sw": 1000
+  },
+  {
+   "src": "work/beverly-hills-lobby/06.webp",
+   "small": "work/beverly-hills-lobby/06-s.webp",
+   "w": 1672,
+   "h": 941,
+   "sw": 1000
+  },
+  {
+   "src": "work/beverly-hills-lobby/07.webp",
+   "small": "work/beverly-hills-lobby/07-s.webp",
+   "w": 1671,
+   "h": 941,
+   "sw": 1000
+  },
+  {
+   "src": "work/beverly-hills-lobby/08.webp",
+   "small": "work/beverly-hills-lobby/08-s.webp",
+   "w": 1254,
+   "h": 1254,
+   "sw": 1000
+  }
+ ],
+ "five-star-hotel": [
+  {
+   "src": "work/five-star-hotel/01.webp",
+   "small": "work/five-star-hotel/01-s.webp",
+   "w": 3200,
+   "h": 2077,
+   "sw": 1000
+  },
+  {
+   "src": "work/five-star-hotel/02.webp",
+   "small": "work/five-star-hotel/02-s.webp",
+   "w": 3200,
+   "h": 2144,
+   "sw": 1000
+  },
+  {
+   "src": "work/five-star-hotel/03.webp",
+   "small": "work/five-star-hotel/03-s.webp",
+   "w": 3200,
+   "h": 1767,
+   "sw": 1000
+  },
+  {
+   "src": "work/five-star-hotel/04.webp",
+   "small": "work/five-star-hotel/04-s.webp",
+   "w": 3200,
+   "h": 2595,
+   "sw": 1000
+  },
+  {
+   "src": "work/five-star-hotel/05.webp",
+   "small": "work/five-star-hotel/05-s.webp",
+   "w": 1920,
+   "h": 1533,
+   "sw": 1000
+  },
+  {
+   "src": "work/five-star-hotel/06.webp",
+   "small": "work/five-star-hotel/06-s.webp",
+   "w": 1920,
+   "h": 1533,
+   "sw": 1000
+  },
+  {
+   "src": "work/five-star-hotel/07.webp",
+   "small": "work/five-star-hotel/07-s.webp",
+   "w": 3200,
+   "h": 2197,
+   "sw": 1000
+  },
+  {
+   "src": "work/five-star-hotel/08.webp",
+   "small": "work/five-star-hotel/08-s.webp",
+   "w": 3200,
+   "h": 2506,
+   "sw": 1000
+  },
+  {
+   "src": "work/five-star-hotel/09.webp",
+   "small": "work/five-star-hotel/09-s.webp",
+   "w": 3200,
+   "h": 2551,
+   "sw": 1000
+  }
+ ],
+ "gh-shopping-plaza": [
+  {
+   "src": "work/gh-shopping-plaza/01.webp",
+   "small": "work/gh-shopping-plaza/01-s.webp",
+   "w": 1920,
+   "h": 1080,
+   "sw": 1000
+  },
+  {
+   "src": "work/gh-shopping-plaza/02.webp",
+   "small": "work/gh-shopping-plaza/02-s.webp",
+   "w": 1920,
+   "h": 1080,
+   "sw": 1000
+  }
+ ],
+ "kallegra": [
+  {
+   "src": "work/kallegra/01.webp",
+   "small": "work/kallegra/01-s.webp",
+   "w": 1251,
+   "h": 784,
+   "sw": 1000
+  },
+  {
+   "src": "work/kallegra/02.webp",
+   "small": "work/kallegra/02-s.webp",
+   "w": 3200,
+   "h": 2004,
+   "sw": 1000
+  },
+  {
+   "src": "work/kallegra/03.webp",
+   "small": "work/kallegra/03-s.webp",
+   "w": 3200,
+   "h": 1849,
+   "sw": 1000
+  },
+  {
+   "src": "work/kallegra/04.webp",
+   "small": "work/kallegra/04-s.webp",
+   "w": 1200,
+   "h": 693,
+   "sw": 1000
+  },
+  {
+   "src": "work/kallegra/05.webp",
+   "small": "work/kallegra/05-s.webp",
+   "w": 3200,
+   "h": 2358,
+   "sw": 1000
+  },
+  {
+   "src": "work/kallegra/06.webp",
+   "small": "work/kallegra/06-s.webp",
+   "w": 1200,
+   "h": 884,
+   "sw": 1000
+  }
+ ],
+ "kensington-apartment": [
+  {
+   "src": "work/kensington-apartment/01.webp",
+   "small": "work/kensington-apartment/01-s.webp",
+   "w": 1513,
+   "h": 932,
+   "sw": 1000
+  },
+  {
+   "src": "work/kensington-apartment/02.webp",
+   "small": "work/kensington-apartment/02-s.webp",
+   "w": 1513,
+   "h": 926,
+   "sw": 1000
+  },
+  {
+   "src": "work/kensington-apartment/03.webp",
+   "small": "work/kensington-apartment/03-s.webp",
+   "w": 1532,
+   "h": 928,
+   "sw": 1000
+  },
+  {
+   "src": "work/kensington-apartment/04.webp",
+   "small": "work/kensington-apartment/04-s.webp",
+   "w": 1038,
+   "h": 900,
+   "sw": 1000
+  },
+  {
+   "src": "work/kensington-apartment/05.webp",
+   "small": "work/kensington-apartment/05-s.webp",
+   "w": 1506,
+   "h": 933,
+   "sw": 1000
+  },
+  {
+   "src": "work/kensington-apartment/06.webp",
+   "small": "work/kensington-apartment/06-s.webp",
+   "w": 552,
+   "h": 901,
+   "sw": 552
+  },
+  {
+   "src": "work/kensington-apartment/07.webp",
+   "small": "work/kensington-apartment/07-s.webp",
+   "w": 750,
+   "h": 871,
+   "sw": 750
+  },
+  {
+   "src": "work/kensington-apartment/08.webp",
+   "small": "work/kensington-apartment/08-s.webp",
+   "w": 1588,
+   "h": 935,
+   "sw": 1000
+  },
+  {
+   "src": "work/kensington-apartment/09.webp",
+   "small": "work/kensington-apartment/09-s.webp",
+   "w": 1576,
+   "h": 927,
+   "sw": 1000
+  },
+  {
+   "src": "work/kensington-apartment/10.webp",
+   "small": "work/kensington-apartment/10-s.webp",
+   "w": 1572,
+   "h": 933,
+   "sw": 1000
+  },
+  {
+   "src": "work/kensington-apartment/11.webp",
+   "small": "work/kensington-apartment/11-s.webp",
+   "w": 1551,
+   "h": 930,
+   "sw": 1000
+  },
+  {
+   "src": "work/kensington-apartment/12.webp",
+   "small": "work/kensington-apartment/12-s.webp",
+   "w": 1554,
+   "h": 925,
+   "sw": 1000
+  },
+  {
+   "src": "work/kensington-apartment/13.webp",
+   "small": "work/kensington-apartment/13-s.webp",
+   "w": 1556,
+   "h": 925,
+   "sw": 1000
+  },
+  {
+   "src": "work/kensington-apartment/14.webp",
+   "small": "work/kensington-apartment/14-s.webp",
+   "w": 1582,
+   "h": 910,
+   "sw": 1000
+  }
+ ],
+ "leon-terrace": [
+  {
+   "src": "work/leon-terrace/01.webp",
+   "small": "work/leon-terrace/01-s.webp",
+   "w": 3200,
+   "h": 1800,
+   "sw": 1000
+  },
+  {
+   "src": "work/leon-terrace/02.webp",
+   "small": "work/leon-terrace/02-s.webp",
+   "w": 3200,
+   "h": 1308,
+   "sw": 1000
+  },
+  {
+   "src": "work/leon-terrace/03.webp",
+   "small": "work/leon-terrace/03-s.webp",
+   "w": 3200,
+   "h": 1800,
+   "sw": 1000
+  },
+  {
+   "src": "work/leon-terrace/04.webp",
+   "small": "work/leon-terrace/04-s.webp",
+   "w": 3200,
+   "h": 1800,
+   "sw": 1000
+  }
+ ],
+ "manhattan-office": [
+  {
+   "src": "work/manhattan-office/01.webp",
+   "small": "work/manhattan-office/01-s.webp",
+   "w": 1132,
+   "h": 939,
+   "sw": 1000
+  },
+  {
+   "src": "work/manhattan-office/02.webp",
+   "small": "work/manhattan-office/02-s.webp",
+   "w": 1129,
+   "h": 940,
+   "sw": 1000
+  },
+  {
+   "src": "work/manhattan-office/03.webp",
+   "small": "work/manhattan-office/03-s.webp",
+   "w": 797,
+   "h": 939,
+   "sw": 797
+  },
+  {
+   "src": "work/manhattan-office/04.webp",
+   "small": "work/manhattan-office/04-s.webp",
+   "w": 794,
+   "h": 936,
+   "sw": 794
+  },
+  {
+   "src": "work/manhattan-office/05.webp",
+   "small": "work/manhattan-office/05-s.webp",
+   "w": 1121,
+   "h": 932,
+   "sw": 1000
+  },
+  {
+   "src": "work/manhattan-office/06.webp",
+   "small": "work/manhattan-office/06-s.webp",
+   "w": 793,
+   "h": 879,
+   "sw": 793
+  },
+  {
+   "src": "work/manhattan-office/07.webp",
+   "small": "work/manhattan-office/07-s.webp",
+   "w": 1126,
+   "h": 937,
+   "sw": 1000
+  },
+  {
+   "src": "work/manhattan-office/08.webp",
+   "small": "work/manhattan-office/08-s.webp",
+   "w": 792,
+   "h": 933,
+   "sw": 792
+  },
+  {
+   "src": "work/manhattan-office/09.webp",
+   "small": "work/manhattan-office/09-s.webp",
+   "w": 1127,
+   "h": 938,
+   "sw": 1000
+  },
+  {
+   "src": "work/manhattan-office/10.webp",
+   "small": "work/manhattan-office/10-s.webp",
+   "w": 1124,
+   "h": 930,
+   "sw": 1000
+  },
+  {
+   "src": "work/manhattan-office/11.webp",
+   "small": "work/manhattan-office/11-s.webp",
+   "w": 1122,
+   "h": 935,
+   "sw": 1000
+  },
+  {
+   "src": "work/manhattan-office/12.webp",
+   "small": "work/manhattan-office/12-s.webp",
+   "w": 1117,
+   "h": 927,
+   "sw": 1000
+  }
+ ],
+ "mayfair-penthouse": [
+  {
+   "src": "work/mayfair-penthouse/01.webp",
+   "small": "work/mayfair-penthouse/01-s.webp",
+   "w": 939,
+   "h": 931,
+   "sw": 939
+  },
+  {
+   "src": "work/mayfair-penthouse/02.webp",
+   "small": "work/mayfair-penthouse/02-s.webp",
+   "w": 935,
+   "h": 936,
+   "sw": 935
+  },
+  {
+   "src": "work/mayfair-penthouse/03.webp",
+   "small": "work/mayfair-penthouse/03-s.webp",
+   "w": 934,
+   "h": 936,
+   "sw": 934
+  },
+  {
+   "src": "work/mayfair-penthouse/04.webp",
+   "small": "work/mayfair-penthouse/04-s.webp",
+   "w": 695,
+   "h": 930,
+   "sw": 695
+  },
+  {
+   "src": "work/mayfair-penthouse/05.webp",
+   "small": "work/mayfair-penthouse/05-s.webp",
+   "w": 937,
+   "h": 930,
+   "sw": 937
+  },
+  {
+   "src": "work/mayfair-penthouse/06.webp",
+   "small": "work/mayfair-penthouse/06-s.webp",
+   "w": 933,
+   "h": 939,
+   "sw": 933
+  },
+  {
+   "src": "work/mayfair-penthouse/07.webp",
+   "small": "work/mayfair-penthouse/07-s.webp",
+   "w": 932,
+   "h": 938,
+   "sw": 932
+  },
+  {
+   "src": "work/mayfair-penthouse/08.webp",
+   "small": "work/mayfair-penthouse/08-s.webp",
+   "w": 929,
+   "h": 929,
+   "sw": 929
+  },
+  {
+   "src": "work/mayfair-penthouse/09.webp",
+   "small": "work/mayfair-penthouse/09-s.webp",
+   "w": 935,
+   "h": 935,
+   "sw": 935
+  },
+  {
+   "src": "work/mayfair-penthouse/10.webp",
+   "small": "work/mayfair-penthouse/10-s.webp",
+   "w": 937,
+   "h": 933,
+   "sw": 937
+  }
+ ],
+ "mittenwald-village": [
+  {
+   "src": "work/mittenwald-village/01.webp",
+   "small": "work/mittenwald-village/01-s.webp",
+   "w": 3200,
+   "h": 2529,
+   "sw": 1000
+  },
+  {
+   "src": "work/mittenwald-village/02.webp",
+   "small": "work/mittenwald-village/02-s.webp",
+   "w": 3200,
+   "h": 1573,
+   "sw": 1000
+  },
+  {
+   "src": "work/mittenwald-village/03.webp",
+   "small": "work/mittenwald-village/03-s.webp",
+   "w": 3200,
+   "h": 2101,
+   "sw": 1000
+  },
+  {
+   "src": "work/mittenwald-village/04.webp",
+   "small": "work/mittenwald-village/04-s.webp",
+   "w": 3200,
+   "h": 1724,
+   "sw": 1000
+  }
+ ],
+ "neolith-facade": [
+  {
+   "src": "work/neolith-facade/01.webp",
+   "small": "work/neolith-facade/01-s.webp",
+   "w": 3200,
+   "h": 1852,
+   "sw": 1000
+  },
+  {
+   "src": "work/neolith-facade/02.webp",
+   "small": "work/neolith-facade/02-s.webp",
+   "w": 1458,
+   "h": 912,
+   "sw": 1000
+  },
+  {
+   "src": "work/neolith-facade/03.webp",
+   "small": "work/neolith-facade/03-s.webp",
+   "w": 3200,
+   "h": 2225,
+   "sw": 1000
+  },
+  {
+   "src": "work/neolith-facade/04.webp",
+   "small": "work/neolith-facade/04-s.webp",
+   "w": 3200,
+   "h": 2057,
+   "sw": 1000
+  },
+  {
+   "src": "work/neolith-facade/05.webp",
+   "small": "work/neolith-facade/05-s.webp",
+   "w": 3200,
+   "h": 2458,
+   "sw": 1000
+  },
+  {
+   "src": "work/neolith-facade/06.webp",
+   "small": "work/neolith-facade/06-s.webp",
+   "w": 3200,
+   "h": 1958,
+   "sw": 1000
+  },
+  {
+   "src": "work/neolith-facade/07.webp",
+   "small": "work/neolith-facade/07-s.webp",
+   "w": 1050,
+   "h": 840,
+   "sw": 1000
+  },
+  {
+   "src": "work/neolith-facade/08.webp",
+   "small": "work/neolith-facade/08-s.webp",
+   "w": 1048,
+   "h": 842,
+   "sw": 1000
+  }
+ ],
+ "paf-library": [
+  {
+   "src": "work/paf-library/01.webp",
+   "small": "work/paf-library/01-s.webp",
+   "w": 1920,
+   "h": 1080,
+   "sw": 1000
+  },
+  {
+   "src": "work/paf-library/02.webp",
+   "small": "work/paf-library/02-s.webp",
+   "w": 1920,
+   "h": 1080,
+   "sw": 1000
+  }
+ ],
+ "paf-officers-club": [
+  {
+   "src": "work/paf-officers-club/01.webp",
+   "small": "work/paf-officers-club/01-s.webp",
+   "w": 1920,
+   "h": 1080,
+   "sw": 1000
+  },
+  {
+   "src": "work/paf-officers-club/02.webp",
+   "small": "work/paf-officers-club/02-s.webp",
+   "w": 1920,
+   "h": 1080,
+   "sw": 1000
+  }
+ ],
+ "palm-residence": [
+  {
+   "src": "work/palm-residence/01.webp",
+   "small": "work/palm-residence/01-s.webp",
+   "w": 743,
+   "h": 778,
+   "sw": 743
+  },
+  {
+   "src": "work/palm-residence/02.webp",
+   "small": "work/palm-residence/02-s.webp",
+   "w": 751,
+   "h": 814,
+   "sw": 751
+  },
+  {
+   "src": "work/palm-residence/03.webp",
+   "small": "work/palm-residence/03-s.webp",
+   "w": 739,
+   "h": 777,
+   "sw": 739
+  },
+  {
+   "src": "work/palm-residence/04.webp",
+   "small": "work/palm-residence/04-s.webp",
+   "w": 742,
+   "h": 758,
+   "sw": 742
+  },
+  {
+   "src": "work/palm-residence/05.webp",
+   "small": "work/palm-residence/05-s.webp",
+   "w": 743,
+   "h": 772,
+   "sw": 743
+  },
+  {
+   "src": "work/palm-residence/06.webp",
+   "small": "work/palm-residence/06-s.webp",
+   "w": 749,
+   "h": 776,
+   "sw": 749
+  },
+  {
+   "src": "work/palm-residence/07.webp",
+   "small": "work/palm-residence/07-s.webp",
+   "w": 749,
+   "h": 780,
+   "sw": 749
+  },
+  {
+   "src": "work/palm-residence/08.webp",
+   "small": "work/palm-residence/08-s.webp",
+   "w": 740,
+   "h": 787,
+   "sw": 740
+  },
+  {
+   "src": "work/palm-residence/09.webp",
+   "small": "work/palm-residence/09-s.webp",
+   "w": 751,
+   "h": 785,
+   "sw": 751
+  },
+  {
+   "src": "work/palm-residence/10.webp",
+   "small": "work/palm-residence/10-s.webp",
+   "w": 748,
+   "h": 846,
+   "sw": 748
+  },
+  {
+   "src": "work/palm-residence/11.webp",
+   "small": "work/palm-residence/11-s.webp",
+   "w": 745,
+   "h": 853,
+   "sw": 745
+  },
+  {
+   "src": "work/palm-residence/12.webp",
+   "small": "work/palm-residence/12-s.webp",
+   "w": 752,
+   "h": 825,
+   "sw": 752
+  },
+  {
+   "src": "work/palm-residence/13.webp",
+   "small": "work/palm-residence/13-s.webp",
+   "w": 749,
+   "h": 843,
+   "sw": 749
+  },
+  {
+   "src": "work/palm-residence/14.webp",
+   "small": "work/palm-residence/14-s.webp",
+   "w": 748,
+   "h": 828,
+   "sw": 748
+  },
+  {
+   "src": "work/palm-residence/15.webp",
+   "small": "work/palm-residence/15-s.webp",
+   "w": 746,
+   "h": 847,
+   "sw": 746
+  }
+ ],
+ "petrofac-building": [
+  {
+   "src": "work/petrofac-building/01.webp",
+   "small": "work/petrofac-building/01-s.webp",
+   "w": 1920,
+   "h": 958,
+   "sw": 1000
+  },
+  {
+   "src": "work/petrofac-building/02.webp",
+   "small": "work/petrofac-building/02-s.webp",
+   "w": 1920,
+   "h": 895,
+   "sw": 1000
+  },
+  {
+   "src": "work/petrofac-building/03.webp",
+   "small": "work/petrofac-building/03-s.webp",
+   "w": 1920,
+   "h": 906,
+   "sw": 1000
+  },
+  {
+   "src": "work/petrofac-building/04.webp",
+   "small": "work/petrofac-building/04-s.webp",
+   "w": 1920,
+   "h": 1613,
+   "sw": 1000
+  },
+  {
+   "src": "work/petrofac-building/05.webp",
+   "small": "work/petrofac-building/05-s.webp",
+   "w": 1920,
+   "h": 1615,
+   "sw": 1000
+  },
+  {
+   "src": "work/petrofac-building/06.webp",
+   "small": "work/petrofac-building/06-s.webp",
+   "w": 1920,
+   "h": 1615,
+   "sw": 1000
+  },
+  {
+   "src": "work/petrofac-building/07.webp",
+   "small": "work/petrofac-building/07-s.webp",
+   "w": 1920,
+   "h": 1619,
+   "sw": 1000
+  },
+  {
+   "src": "work/petrofac-building/08.webp",
+   "small": "work/petrofac-building/08-s.webp",
+   "w": 1920,
+   "h": 1619,
+   "sw": 1000
+  },
+  {
+   "src": "work/petrofac-building/09.webp",
+   "small": "work/petrofac-building/09-s.webp",
+   "w": 1920,
+   "h": 1623,
+   "sw": 1000
+  }
+ ],
+ "villa-venice": [
+  {
+   "src": "work/villa-venice/01.webp",
+   "small": "work/villa-venice/01-s.webp",
+   "w": 3200,
+   "h": 2300,
+   "sw": 1000
+  },
+  {
+   "src": "work/villa-venice/02.webp",
+   "small": "work/villa-venice/02-s.webp",
+   "w": 3200,
+   "h": 2011,
+   "sw": 1000
+  },
+  {
+   "src": "work/villa-venice/03.webp",
+   "small": "work/villa-venice/03-s.webp",
+   "w": 3200,
+   "h": 2565,
+   "sw": 1000
+  },
+  {
+   "src": "work/villa-venice/04.webp",
+   "small": "work/villa-venice/04-s.webp",
+   "w": 3200,
+   "h": 2300,
+   "sw": 1000
+  },
+  {
+   "src": "work/villa-venice/05.webp",
+   "small": "work/villa-venice/05-s.webp",
+   "w": 3200,
+   "h": 2434,
+   "sw": 1000
+  },
+  {
+   "src": "work/villa-venice/06.webp",
+   "small": "work/villa-venice/06-s.webp",
+   "w": 3200,
+   "h": 2536,
+   "sw": 1000
+  },
+  {
+   "src": "work/villa-venice/07.webp",
+   "small": "work/villa-venice/07-s.webp",
+   "w": 3200,
+   "h": 2272,
+   "sw": 1000
+  },
+  {
+   "src": "work/villa-venice/08.webp",
+   "small": "work/villa-venice/08-s.webp",
+   "w": 3200,
+   "h": 2168,
+   "sw": 1000
+  },
+  {
+   "src": "work/villa-venice/09.webp",
+   "small": "work/villa-venice/09-s.webp",
+   "w": 3200,
+   "h": 1989,
+   "sw": 1000
+  },
+  {
+   "src": "work/villa-venice/10.webp",
+   "small": "work/villa-venice/10-s.webp",
+   "w": 3200,
+   "h": 2010,
+   "sw": 1000
+  }
+ ],
+ "zahid-residence": [
+  {
+   "src": "work/zahid-residence/01.webp",
+   "small": "work/zahid-residence/01-s.webp",
+   "w": 1920,
+   "h": 1080,
+   "sw": 1000
+  },
+  {
+   "src": "work/zahid-residence/02.webp",
+   "small": "work/zahid-residence/02-s.webp",
+   "w": 1920,
+   "h": 1080,
+   "sw": 1000
+  }
+ ]
+}

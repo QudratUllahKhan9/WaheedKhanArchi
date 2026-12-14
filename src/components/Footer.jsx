@@ -1,39 +1,19 @@
-export default function Footer({ navigate }) {
-  const go = (to) => () => navigate(to)
+import { site } from '../data/site.js'
+
+export default function Footer() {
   return (
-    <footer className="site-footer">
+    <footer className="footer">
       <div className="wrap">
-        <div className="footer-top">
-          <div className="footer-brand">
-            <img src="logo-khan-white.png" alt="Khan Studio" width="190" height="47" />
-            <p>
-              Architecture, Interior, Digital<br />
-              Founded 2021
-            </p>
-          </div>
-
-          <nav className="footer-links" aria-label="Footer">
-            <button onClick={go('/about')}>Studio</button>
-            <button onClick={go('/projects')}>Projects</button>
-            <button onClick={go('/services')}>Services</button>
-            <button onClick={go('/team')}>Team</button>
-            <button onClick={go('/career')}>Career</button>
-            <button onClick={go('/contact')}>Contact</button>
-          </nav>
-
-          <div className="footer-contact">
-            <a href="mailto:studio@khanstudio.pk">studio@khanstudio.pk</a>
-            <a href="tel:+92510000000">+92 51 000 0000</a>
-            <p>E-11, Islamabad, Pakistan</p>
-          </div>
-        </div>
-
-        <div className="footer-bottom">
-          <p>Copyright {new Date().getFullYear()} Khan Studio</p>
-          <p className="footer-note">Studio website. Project imagery is illustrative.</p>
-          <button className="to-top" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
-            Back to top <span className="arw">&#8593;</span>
-          </button>
+        <p className="footer-ask">Have a plot, a flat or a drawing set waiting?</p>
+        <a className="pill pill--solid" href="#/contact">Write to us</a>
+        <div className="footer-row">
+          <img src="brand/logo-khan.png" alt="Khan Studio" width="808" height="198" loading="lazy" />
+          <p>{site.address}</p>
+          <p>
+            <a href={`mailto:${site.email}`}>{site.email}</a>
+            {site.phone && <><br /><a href={`tel:${site.phone.replace(/\s/g, '')}`}>{site.phone}</a></>}
+          </p>
+          <p>© {new Date().getFullYear()} Khan Studio</p>
         </div>
       </div>
     </footer>
