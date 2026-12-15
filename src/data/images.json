@@ -914,5 +914,242 @@
    "h": 1080,
    "sw": 1000
   }
+ ],
+ "azj-villa": [
+  {
+   "src": "work/azj-villa/01.webp",
+   "small": "work/azj-villa/01-s.webp",
+   "w": 1200,
+   "h": 750,
+   "sw": 1000
+  },
+  {
+   "src": "work/azj-villa/02.webp",
+   "small": "work/azj-villa/02-s.webp",
+   "w": 1200,
+   "h": 659,
+   "sw": 1000
+  },
+  {
+   "src": "work/azj-villa/03.webp",
+   "small": "work/azj-villa/03-s.webp",
+   "w": 1671,
+   "h": 941,
+   "sw": 1000
+  },
+  {
+   "src": "work/azj-villa/04.webp",
+   "small": "work/azj-villa/04-s.webp",
+   "w": 1670,
+   "h": 941,
+   "sw": 1000
+  },
+  {
+   "src": "work/azj-villa/05.webp",
+   "small": "work/azj-villa/05-s.webp",
+   "w": 1672,
+   "h": 941,
+   "sw": 1000
+  },
+  {
+   "src": "work/azj-villa/06.webp",
+   "small": "work/azj-villa/06-s.webp",
+   "w": 1672,
+   "h": 941,
+   "sw": 1000
+  },
+  {
+   "src": "work/azj-villa/07.webp",
+   "small": "work/azj-villa/07-s.webp",
+   "w": 1671,
+   "h": 941,
+   "sw": 1000
+  },
+  {
+   "src": "work/azj-villa/08.webp",
+   "small": "work/azj-villa/08-s.webp",
+   "w": 1671,
+   "h": 941,
+   "sw": 1000
+  },
+  {
+   "src": "work/azj-villa/09.webp",
+   "small": "work/azj-villa/09-s.webp",
+   "w": 1672,
+   "h": 941,
+   "sw": 1000
+  },
+  {
+   "src": "work/azj-villa/10.webp",
+   "small": "work/azj-villa/10-s.webp",
+   "w": 1672,
+   "h": 941,
+   "sw": 1000
+  },
+  {
+   "src": "work/azj-villa/11.webp",
+   "small": "work/azj-villa/11-s.webp",
+   "w": 1333,
+   "h": 941,
+   "sw": 1000
+  },
+  {
+   "src": "work/azj-villa/12.webp",
+   "small": "work/azj-villa/12-s.webp",
+   "w": 1671,
+   "h": 941,
+   "sw": 1000
+  },
+  {
+   "src": "work/azj-villa/13.webp",
+   "small": "work/azj-villa/13-s.webp",
+   "w": 1671,
+   "h": 941,
+   "sw": 1000
+  },
+  {
+   "src": "work/azj-villa/14.webp",
+   "small": "work/azj-villa/14-s.webp",
+   "w": 1670,
+   "h": 941,
+   "sw": 1000
+  },
+  {
+   "src": "work/azj-villa/15.webp",
+   "small": "work/azj-villa/15-s.webp",
+   "w": 1254,
+   "h": 1144,
+   "sw": 1000
+  },
+  {
+   "src": "work/azj-villa/16.webp",
+   "small": "work/azj-villa/16-s.webp",
+   "w": 590,
+   "h": 397,
+   "sw": 590
+  }
+ ],
+ "wali-residence": [
+  {
+   "src": "work/wali-residence/01.webp",
+   "small": "work/wali-residence/01-s.webp",
+   "w": 3200,
+   "h": 1800,
+   "sw": 1000
+  },
+  {
+   "src": "work/wali-residence/02.webp",
+   "small": "work/wali-residence/02-s.webp",
+   "w": 3126,
+   "h": 2160,
+   "sw": 1000
+  },
+  {
+   "src": "work/wali-residence/03.webp",
+   "small": "work/wali-residence/03-s.webp",
+   "w": 2560,
+   "h": 1440,
+   "sw": 1000
+  },
+  {
+   "src": "work/wali-residence/04.webp",
+   "small": "work/wali-residence/04-s.webp",
+   "w": 2560,
+   "h": 1440,
+   "sw": 1000
+  },
+  {
+   "src": "work/wali-residence/05.webp",
+   "small": "work/wali-residence/05-s.webp",
+   "w": 3200,
+   "h": 2065,
+   "sw": 1000
+  },
+  {
+   "src": "work/wali-residence/06.webp",
+   "small": "work/wali-residence/06-s.webp",
+   "w": 1672,
+   "h": 941,
+   "sw": 1000
+  },
+  {
+   "src": "work/wali-residence/07.webp",
+   "small": "work/wali-residence/07-s.webp",
+   "w": 1672,
+   "h": 941,
+   "sw": 1000
+  },
+  {
+   "src": "work/wali-residence/08.webp",
+   "small": "work/wali-residence/08-s.webp",
+   "w": 1672,
+   "h": 941,
+   "sw": 1000
+  },
+  {
+   "src": "work/wali-residence/09.webp",
+   "small": "work/wali-residence/09-s.webp",
+   "w": 589,
+   "h": 631,
+   "sw": 589
+  }
+ ],
+ "wav-villa": [
+  {
+   "src": "work/wav-villa/01.webp",
+   "small": "work/wav-villa/01-s.webp",
+   "w": 1670,
+   "h": 942,
+   "sw": 1000
+  },
+  {
+   "src": "work/wav-villa/02.webp",
+   "small": "work/wav-villa/02-s.webp",
+   "w": 1670,
+   "h": 942,
+   "sw": 1000
+  },
+  {
+   "src": "work/wav-villa/03.webp",
+   "small": "work/wav-villa/03-s.webp",
+   "w": 1670,
+   "h": 942,
+   "sw": 1000
+  },
+  {
+   "src": "work/wav-villa/04.webp",
+   "small": "work/wav-villa/04-s.webp",
+   "w": 1672,
+   "h": 941,
+   "sw": 1000
+  },
+  {
+   "src": "work/wav-villa/05.webp",
+   "small": "work/wav-villa/05-s.webp",
+   "w": 1672,
+   "h": 941,
+   "sw": 1000
+  },
+  {
+   "src": "work/wav-villa/06.webp",
+   "small": "work/wav-villa/06-s.webp",
+   "w": 1672,
+   "h": 941,
+   "sw": 1000
+  },
+  {
+   "src": "work/wav-villa/07.webp",
+   "small": "work/wav-villa/07-s.webp",
+   "w": 1671,
+   "h": 941,
+   "sw": 1000
+  },
+  {
+   "src": "work/wav-villa/08.webp",
+   "small": "work/wav-villa/08-s.webp",
+   "w": 1672,
+   "h": 941,
+   "sw": 1000
+  }
  ]
 }

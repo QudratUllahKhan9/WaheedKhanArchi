@@ -18,6 +18,14 @@ export const projects = [
     'Shops at street level with four floors above, on a corner plot. Timber toned screens and balconies break up the long face.'),
   p('leon-terrace', 'Leon Terrace Residence', 'Winter Garden, Florida', '', 'Architecture', 'Design and drawings',
     'A two storey house under one long floating roof, with a stone core, glass balconies and a full material board and drawing set.'),
+  p('wali-residence', 'Mr Wali Residence', 'Gulberg Green, Islamabad', '2021', 'Architecture', 'Architectural and facade design',
+    'A contemporary family house with a composition of dark stone, warm timber and white frames, a landscaped forecourt and interiors in marble, walnut and soft light.',
+    { more: ['The scope covered space planning for the ground and first floor, front and rear elevations, material selection, balcony and car porch design, landscaping, and lounge, dining and bedroom interior concepts with realistic renders.'] }),
+  p('wav-villa', 'WAV Villa', 'Abu Dhabi, UAE', '2023', 'Architecture', 'Architectural and interior design',
+    'A two storey villa in cream stone, black frames and timber screens, with a warm interior of lounge, kitchen, bedroom and bath.'),
+  p('azj-villa', 'AZJ Villa', 'Abu Dhabi, UAE', '2023', 'Architecture', 'Architectural and interior design',
+    'A contemporary villa with clean lines, curved roof edges and wide glazing, and interiors in ivory, sage green, marble and champagne gold.',
+    { more: ['The scope covered exterior facades, materials and landscaping, interior design for the living areas, majlis, dining, kitchen, bedrooms, study and bathrooms, and photorealistic exterior and interior renders. The last two images are the material board and the concept note.'] }),
 
   p('beverly-hills-lobby', 'Beverly Hills Lobby', 'California, USA', '2025', 'Interior', 'Interior design',
     'A reception and lift lobby in veined stone, warm timber and brass, lit mostly from coves and behind the joinery.'),
@@ -58,8 +66,8 @@ export const categories = ['All', 'Architecture', 'Interior', 'BIM and 3D']
 
 // Projects from the portfolio list that don't have photos on the site yet.
 export const otherWork = [
-  ['WAV Villa', 'Abu Dhabi', '2023'], ['AZJ Villa', 'Abu Dhabi', '2023'], ['ARF Villa', 'Abu Dhabi', '2024'],
-  ['Asim Residence', 'Islamabad', '2021'], ['Wali Residence', 'Islamabad', '2021'], ['Mudassir Residence', 'Islamabad', '2022'],
+  ['ARF Villa', 'Abu Dhabi', '2024'],
+  ['Asim Residence', 'Islamabad', '2021'], ['Mudassir Residence', 'Islamabad', '2022'],
   ['Saad Residence', 'Islamabad', '2022'], ['Blackberry Terrace', 'Florida', '2021'], ['Ashfaq Residence', 'DHA, Pakistan', '2022'],
   ['PAF Sports Complex', 'Islamabad', '2021'], ['Westfield Retail Lounge', 'London', '2022'], ['CBRC', 'Islamabad', '2022'],
   ['Downtown Fitness Club', 'Dubai', '2024'], ['Marina Walk Retail Centre', 'Dubai', '2025'],

@@ -7,14 +7,14 @@ export const team = [
 
   // Architecture & Design
   { id: 'hanif', name: 'Hanif Khan', role: 'Associate Architect | Architecture Lead', since: '2021', dept: 'Architecture & Design', image: 'team/hanif.webp', focus: 'Architecture' },
-  { id: 'mustafa', name: 'Mustafa', role: 'Senior Architect', since: '2022', dept: 'Architecture & Design', image: 'team/mustafa.webp', focus: 'Architecture' },
+  // { id: 'mustafa', name: 'Mustafa', role: 'Senior Architect', since: '2022', dept: 'Architecture & Design', image: 'team/mustafa.webp', focus: 'Architecture' },
   { id: 'tayyab', name: 'Tayyab Khan', role: 'BIM Architect', since: '2025', dept: 'Architecture & Design', image: 'team/tayyab.webp', focus: 'Architecture · BIM' },
   { id: 'aiman', name: 'Aiman Nazir', role: 'Interior Designer', since: '2025', dept: 'Architecture & Design', image: 'team/aiman.webp', focus: 'Interior design' },
 
   // BIM & Digital Engineering
   { id: 'asad', name: 'Asad Ullah Khan', role: 'BIM Lead / Coordinator | BIM Modeler', since: '2021', dept: 'BIM & Digital Engineering', image: 'team/asad.webp', focus: 'BIM coordination' },
-  { id: 'ahmed-raza', name: 'Engr. Ahmed Raza', role: 'Senior MEP BIM Modeler', since: '2021', dept: 'BIM & Digital Engineering', image: 'team/ahmed-raza.webp', focus: 'MEP BIM' },
-  { id: 'usman-ali', name: 'Engr. Usman Ali', role: 'Mechanical BIM Modeler', since: '2022', dept: 'BIM & Digital Engineering', image: 'team/usman.webp', focus: 'Mechanical BIM' },
+  // { id: 'ahmed-raza', name: 'Engr. Ahmed Raza', role: 'Senior MEP BIM Modeler', since: '2021', dept: 'BIM & Digital Engineering', image: 'team/ahmed-raza.webp', focus: 'MEP BIM' },
+  // { id: 'usman-ali', name: 'Engr. Usman Ali', role: 'Mechanical BIM Modeler', since: '2022', dept: 'BIM & Digital Engineering', image: 'team/usman.webp', focus: 'Mechanical BIM' },
   { id: 'senan', name: 'Senan Khan', role: 'Electrical BIM Modeler', since: '2023', dept: 'BIM & Digital Engineering', image: 'team/senan.webp', focus: 'Electrical BIM' },
   { id: 'salman', name: 'Engr. Salman Khan', role: 'Plumbing & Fire Protection BIM Modeler', since: '2024', dept: 'BIM & Digital Engineering', image: '', focus: 'Plumbing & fire BIM' },
   { id: 'hamza', name: 'Hamza Malik', role: 'Architectural BIM Modeler', since: '2024', dept: 'BIM & Digital Engineering', image: '', focus: 'Architectural BIM' },
@@ -30,7 +30,7 @@ export const team = [
   { id: 'afnan', name: 'Muhammad Afnan', role: 'IT & Technical Support', since: '', dept: 'IT & Technology', image: '', focus: 'IT support' },
 
   // Sales & Business Development
-  { id: 'raja-saad', name: 'Raja Saad', role: 'Head of Business Development', since: '', dept: 'Business Development', image: '', focus: 'Business development' },
+  { id: 'raja-saad', name: 'Raja Saad', role: 'Head of Business Development', since: '', dept: 'Business Development', image: '', focus: 'Business development', image: 'team/raja-saad.webp' },
   { id: 'ahmad', name: 'Ahmad Mushtaq', role: 'Sales Executive', since: '', dept: 'Business Development', image: '', focus: 'Sales' },
 
   // Finance & Accounts
