@@ -47,7 +47,7 @@ const services = [
     "image": "work/palm-residence/11"
   },
   {
-    "title": "BIM and 3D",
+    "title": "Digital",
     "text": "Revit models, coordination, shop drawings, quantities and renders, for our own projects or as your remote team.",
     "items": [
       "Architectural, Structural, MEP & Landscape BIM",

@@ -38,31 +38,31 @@ export const projects = [
   p('palm-residence', 'The Palm Residence', 'Dubai, UAE', '2021', 'Interior', 'Interior design',
     'A villa interior arranged around a floating stone stair with a planted bed beneath it, and a double height living room.'),
 
-  p('five-star-hotel', 'Five Star Hotel', 'Dubai, UAE', '2024', 'BIM and 3D', 'Complete BIM package',
+  p('five-star-hotel', 'Five Star Hotel', 'Dubai, UAE', '2024', 'Digital', 'Complete BIM package',
     'BIM for a hotel of two basements, ground floor, four upper floors and roof, with a detailed GFRC facade.',
     { drawing: true, more: ['We built architectural, structural and MEP models from IFC packages and CAD drawings, ran clash detection between disciplines and prepared construction documentation and quantities.'] }),
-  p('villa-venice', 'Villa Venice', 'Dubai, UAE', '2024', 'BIM and 3D', 'Architecture and LOD 350 model',
+  p('villa-venice', 'Villa Venice', 'Dubai, UAE', '2024', 'Digital', 'Architecture and LOD 350 model',
     'Six months of design and modelling for a Venetian style estate, from the site plan to columns, cornices and fountains in GFRC.',
     { drawing: true }),
-  p('neolith-facade', 'Oil Company Facade', 'Dubai, UAE', '2025', 'BIM and 3D', 'Facade design and detailing',
+  p('neolith-facade', 'Oil Company Facade', 'Dubai, UAE', '2025', 'Digital', 'Facade design and detailing',
     'A Neolith porcelain facade developed in Revit, with parapet details, cladding sections, steel support framing and fixings.',
     { drawing: true }),
-  p('amaala-triple-bay', 'AMAALA Triple Bay', 'Saudi Arabia', '2024', 'BIM and 3D', 'Architectural and structural BIM',
+  p('amaala-triple-bay', 'AMAALA Triple Bay', 'Saudi Arabia', '2024', 'Digital', 'Architectural and structural BIM',
     'Floating pontoons and gangways for a marina, modelled at LOD 350 from IFC files and 2D drawings, with custom Revit families.',
     { drawing: true }),
-  p('mittenwald-village', 'Frank Bader, Mittenwald Village', 'Mittenwald, Germany', '2025', 'BIM and 3D', 'Planning and LOD 300 model',
+  p('mittenwald-village', 'Frank Bader, Mittenwald Village', 'Mittenwald, Germany', '2025', 'Digital', 'Planning and LOD 300 model',
     'A residential scheme in the Alps with pitched roofs, terraces and a pool, taken from site layout and zoning to a Revit model.',
     { drawing: true }),
-  p('kallegra', 'Kallegra', 'Dubai, UAE', '2026', 'BIM and 3D', '3D rendering',
+  p('kallegra', 'Kallegra', 'Dubai, UAE', '2026', 'Digital', '3D rendering',
     'Realistic images made from the client’s BIM model: the glazed atrium, the curved stair and the shared spaces around them.',
     { drawing: true }),
-  p('petrofac-building', 'Petrofac Building', 'Sharjah, UAE', '2023', 'BIM and 3D', 'CAD to BIM, LOD 300',
+  p('petrofac-building', 'Petrofac Building', 'Sharjah, UAE', '2023', 'Digital', 'CAD to BIM, LOD 300',
     'Existing 2D architectural and structural drawings turned into one coordinated Revit model.',
     { drawing: true })
 ]
 
 export const bySlug = (slug) => projects.find((x) => x.slug === slug)
-export const categories = ['All', 'Architecture', 'Interior', 'BIM and 3D']
+export const categories = ['All', 'Architecture', 'Interior', 'Digital']
 
 // Projects from the portfolio list that don't have photos on the site yet.
 export const otherWork = [
